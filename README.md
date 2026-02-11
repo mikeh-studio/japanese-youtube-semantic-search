@@ -10,9 +10,7 @@ A Python tool that enables semantic search on Japanese YouTube video transcripts
 - ⚡ Fast similarity search using FAISS
 - 🎯 Returns timestamped results with YouTube links
 - 📝 Automatic logging of searches with timestamps
-- 📊 **Comprehensive evaluation framework** with precision, recall, MRR metrics
-- 📈 **Performance benchmarking** capabilities
-- 🎨 **Automated visualizations** of search quality metrics
+- 📊 Comprehensive evaluation framework with precision, recall, MRR metrics
 
 ## Installation
 
@@ -95,27 +93,15 @@ Or run components separately:
 ```bash
 # Run evaluation
 python evaluation.py
-
-# Generate visualizations
-python visualize_metrics.py
 ```
 
-### Metrics Provided
+### Evaluation Metrics Provided
 
 - **Precision@K**: What fraction of top K results are relevant?
 - **Recall@K**: What fraction of relevant items were found in top K?
 - **MRR (Mean Reciprocal Rank)**: Where does the first relevant result appear?
 - **NDCG**: Quality of ranking with graded relevance
-- **Latency**: Search speed (mean, median, P95, P99)
 
-### Visualizations Generated
-
-- Precision/Recall curves
-- Latency distributions
-- MRR by query
-- Comprehensive metrics dashboard
-
-See [EVALUATION_GUIDE.md](EVALUATION_GUIDE.md) for detailed documentation.
 
 ## Technical Details
 
